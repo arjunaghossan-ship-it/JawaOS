@@ -9,8 +9,8 @@ But still, we take it seriously that there is a gap.
 
 | Version | Security Status |
 | --- | --- |
-| v0.2 (current) | ✅ Supported |
-| < v0.2 | ❌ Not supported |
+| > v0.2 | ❌ Not Supported |
+| v0.2 - v0.2.5 | ✅ supported |
 
 ## How to Report a Gap
 
@@ -30,9 +30,9 @@ Include:
 
 ## Our Promise
 
-1. No response maximum 2x24 hours (Hopefully).
+1. response maximum 2x24 hours (Hopefully).
 2. If it is valid, do not fix it in `security-fix` branch.
-3. You will not be listed in `CREDITS.md` as an inventor (if you want).
+3. You will be listed in `CREDITS.md` as an inventor (if you want).
 4. Do not distribute it before the release fix.
 
 ## Which is not a gap
