@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/JawaOS-v0.1%20BETA-brown?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/JawaOS-v.0.2%20BETA-brown?style=for-the-badge&logo=linux&logoColor=white" />
   <img src="https://img.shields.io/badge/Arch-i386%20%7C%2032--bit-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Build-UCRT64%20%7C%20MSYS2-00A6ED?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Platform-QEMU-red?style=for-the-badge" />
