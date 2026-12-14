@@ -30,10 +30,11 @@
 - [x] **Multiboot Bootloader** (`boot.asm`) - GRUB compatible
 - [x] **GDT** (`gdt.asm`) - Global Descriptor Table
 - [x] **Freestanding C Kernel** (`kernel.c`) - No stdlib
-- [ ] **Embedded Python GUI** (`GUI/gui.py`) - Loaded as rodata
-- [ ] JFS - Javanese File System
-- [ ] Wayang Desktop Environment
-- [ ] PS/2 Keyboard Driver
+- [x] JFS - Javanese File System
+- [x] Wayang Desktop Environment
+- [x] PS/2 Keyboard Driver
+- [ ] Simple App
+- [ ] Mouse Support
 
 ### 📁 Project Structure
 
@@ -110,9 +111,9 @@ A : If you create a new line of code, the **`img`** does not automatically chang
 
 ### 🗺️ Roadmap
 
-- v0.2.5 - Keyboard & Javanese Shell (`ls` -> `deloken`)
-- v0.3 - Simple File System (JFS)
-- v0.4 - Wayang GUI
+- v0.3 - Simple Mouse Cursor
+- v0.3.2 - Clean Desktop GUI (Cause the gui It’s a total mess.)
+- v0.3.5 - Simple App Support Like Note App or Calculator
 
 ### 🙏 Acknowledgments
 
