@@ -45,13 +45,9 @@ JawaOS/
 │   └── screenshot.png
 └── source/
     ├── boot.asm
-    ├── gdt.asm
     ├── kernel.c
     ├── linker.ld
-    ├── Makefile
-    └── GUI/
-        ├── gui.c
-        └── gui.py
+    └── run.sh
 ```
 
 ### 🛠️ Prerequisites
@@ -72,16 +68,18 @@ cd JawaOS/source
 make clean
 make run
 ```
-<img width="833" height="466" alt="Berhasil-Booting -Perdana" src="https://github.com/user-attachments/assets/a35e1fca-0dcc-4ace-82d6-e715264bbb0e" />
+<img width="641" height="453" alt="image" src="https://github.com/user-attachments/assets/7f7b64e0-cc8a-428b-9156-6a3c6cfc6619" />
+
 
 
 ### 🔧 Commands
 
 | Command | Description |
 | :--- | :--- |
-| `make` | Build kernel only |
-| `make run` | Build + Run in QEMU with `-accel tcg` |
-| `make clean` (Not Recomended) | Remove .o and .bin files |
+| `help` | Show the command |
+| `about` | Print about in the CLI |
+| `echo` | Write something and that will print on the cli |
+| `clear` | Clear the cli |
 
 ### ❓ Troubleshooting
 
@@ -89,7 +87,12 @@ make run
 ```bash
 # you are in root, must enter source/
 cd source
-make run
+./run.sh
+```
+if you want to add something and want to run just write
+```bash
+rm -f build/* jawaos.img
+./run.sh
 ```
 
 **`missing separator`**
@@ -100,9 +103,14 @@ Makefile must use TAB, not spaces. Recreate Makefile with TAB indentation.
 mv Linker.ld linker.ld
 ```
 
+### 🤔 QnA
+Q : Why do I have to delete the **`.img`** file if I make modifications to the code?
+
+A : If you create a new line of code, the **`img`** does not automatically change as well.
+
 ### 🗺️ Roadmap
 
-- v0.2 - Keyboard & Javanese Shell (`ls` -> `deloken`)
+- v0.2.5 - Keyboard & Javanese Shell (`ls` -> `deloken`)
 - v0.3 - Simple File System (JFS)
 - v0.4 - Wayang GUI
 
